@@ -5,7 +5,7 @@
 Welcome to my personal portfolio website! This project represents my journey as a web developer, showcasing my skills, projects, interests, and creativity through a simple and interactive web experience.
 
 <p align="center">
-  <a href="https://sapkotapragyan.github.io/website/index.html">
+  <a href="https://sapkotapragyan.github.io/Test/index.html#home">
     <img src="https://img.shields.io/badge/🌐_Visit-Live_Website-blue?style=for-the-badge" alt="Live Website">
   </a>
 </p>
@@ -42,19 +42,19 @@ The website provides visitors with an overview of who I am, what I create, and h
 
 ## 📂 Website Pages
 
-| Page | Description |
-| --- | --- |
-| `index.html` | Scrollable home, About, Journey, Work, and Contact sections |
-| `aboutme.html` | Standalone personal introduction |
-| `journey.html` | Standalone education and participation timeline |
-| `project.html` | Standalone selected project |
-| `contact.html` | Separate contact page |
+| Page           | Description                                                 |
+| -------------- | ----------------------------------------------------------- |
+| `index.html`   | Scrollable home, About, Journey, Work, and Contact sections |
+| `aboutme.html` | Standalone personal introduction                            |
+| `journey.html` | Standalone education and participation timeline             |
+| `project.html` | Standalone selected project                                 |
+| `contact.html` | Separate contact page                                       |
 
 ## 🚀 Live Demo
 
 Explore my portfolio website:
 
-**[https://sapkotapragyan.github.io/website/](https://sapkotapragyan.github.io/website/)**
+**[https://sapkotapragyan.github.io/Test/index.html#home](https://sapkotapragyan.github.io/website/)**
 
 ## 🎯 Project Goals
 
