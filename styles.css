@@ -54,6 +54,7 @@ button { font: inherit; }
 .brand-mark span { color: var(--accent); }
 .nav-links { display: flex; align-items: center; gap: 37px; color: var(--muted); font-size: 13px; }
 .nav-links > a { transition: color .2s, transform .2s; }
+.nav-links > a[aria-current="page"] { color: var(--accent); font-weight: 700; }
 .nav-links > a:not(.nav-contact):hover, .text-link:hover, .social-links a:hover { color: var(--accent); }
 .nav-contact { padding: 9px 15px; border: 1px solid #cbd1c5; border-radius: 999px; color: var(--text); background: rgb(255 255 255 / 60%); }
 .nav-contact span { margin-left: 9px; color: var(--accent); }
@@ -94,8 +95,8 @@ button { font: inherit; }
 
 .section { padding: 112px 0; }
 .about-section { border-top: 1px solid var(--line); background: rgb(242 239 231 / 70%); }
-.section-heading h2, .contact-inner h2 { margin: 0; font: 700 clamp(38px, 5vw, 58px)/1.13 var(--font-display); letter-spacing: -.06em; }
-.section-heading h2 .accent-text, .contact-inner h2 .accent-text { font-family: var(--font-serif); font-weight: 500; font-style: italic; letter-spacing: -.04em; }
+.section-heading h1, .section-heading h2, .contact-inner h1, .contact-inner h2 { margin: 0; font: 700 clamp(38px, 5vw, 58px)/1.13 var(--font-display); letter-spacing: -.06em; }
+.section-heading h1 .accent-text, .section-heading h2 .accent-text, .contact-inner h1 .accent-text, .contact-inner h2 .accent-text { font-family: var(--font-serif); font-weight: 500; font-style: italic; letter-spacing: -.04em; }
 .about-grid { display: grid; grid-template-columns: 1fr .75fr; gap: 105px; margin-top: 53px; }
 .about-intro p { max-width: 515px; color: var(--muted); line-height: 1.9; }
 .about-intro .lead { margin-top: 0; color: var(--text); font-size: 18px; line-height: 1.75; }
@@ -130,7 +131,7 @@ button { font: inherit; }
 .project-info { display: flex; flex-direction: column; justify-content: center; padding: 48px 45px; }
 .project-number { color: var(--accent); font: 500 10px var(--font-mono); }
 .project-number span { color: var(--quiet); font-size: 8px; letter-spacing: .08em; }
-.project-info h3 { margin: 21px 0 10px; font: 700 30px var(--font-display); letter-spacing: -.05em; }
+.project-info h2, .project-info h3 { margin: 21px 0 10px; font: 700 30px var(--font-display); letter-spacing: -.05em; }
 .project-info > p { max-width: 355px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.9; }
 .project-facts { display: flex; gap: 43px; margin-top: 28px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .project-facts div { display: flex; flex-direction: column; gap: 5px; }
@@ -148,12 +149,12 @@ button { font: inherit; }
 .timeline-marker { position: absolute; top: 29px; left: 0; width: 8px; height: 8px; border: 2px solid #fff; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgb(82 119 93 / 12%); }
 .timeline-meta { display: flex; justify-content: space-between; color: var(--quiet); font: 500 8px var(--font-mono); letter-spacing: .1em; }
 .timeline-meta span:first-child { color: var(--accent); }
-.timeline-item h3 { margin: 11px 0 3px; font: 600 17px var(--font-display); letter-spacing: -.025em; }
+.timeline-item h2, .timeline-item h3 { margin: 11px 0 3px; font: 600 17px var(--font-display); letter-spacing: -.025em; }
 .timeline-item p { margin: 0; color: var(--muted); font-size: 12px; }
 
 .contact-section { position: relative; overflow: hidden; padding: 105px 0 91px; border-top: 1px solid var(--line); background: radial-gradient(ellipse at 82% 55%, rgb(82 119 93 / 10%), transparent 40%), #f8f6f0; }
 .contact-inner { position: relative; }
-.contact-inner h2 { font-size: clamp(56px, 8vw, 91px); line-height: 1.02; }
+.contact-inner h1, .contact-inner h2 { font-size: clamp(56px, 8vw, 91px); line-height: 1.02; }
 .contact-description { max-width: 420px; margin: 23px 0 24px; color: var(--muted); font-size: 14px; }
 .contact-phone { display: inline-flex; align-items: center; gap: 12px; padding-bottom: 6px; border-bottom: 1px solid #9db29b; color: var(--text); font: 600 19px var(--font-display); letter-spacing: -.025em; }
 .contact-phone span { color: var(--accent); font-size: 15px; }
@@ -201,7 +202,7 @@ button { font: inherit; }
   .art-core { width: 105px; height: 105px; }
   .scroll-cue { bottom: 32px; }
   .section { padding: 78px 0; }
-  .section-heading h2 { font-size: 42px; }
+  .section-heading h1, .section-heading h2 { font-size: 42px; }
   .eyebrow { margin-bottom: 17px; font-size: 9px; }
   .about-grid, .journey-grid { grid-template-columns: 1fr; gap: 38px; margin-top: 33px; }
   .about-intro .lead { font-size: 16px; }
@@ -214,14 +215,14 @@ button { font: inherit; }
   .browser-content { min-height: 165px; padding: 10px 12px 8px; }
   .mock-hero { min-height: 110px; }
   .project-info { padding: 29px 24px; }
-  .project-info h3 { margin-top: 14px; font-size: 26px; }
+  .project-info h2, .project-info h3 { margin-top: 14px; font-size: 26px; }
   .project-facts { gap: 30px; }
   .journey-grid { gap: 28px; }
   .journey-heading h2 { font-size: 46px; }
   .journey-intro { margin-top: 13px; }
-  .timeline-item h3 { font-size: 16px; }
+  .timeline-item h2, .timeline-item h3 { font-size: 16px; }
   .contact-section { padding: 78px 0 65px; }
-  .contact-inner h2 { font-size: clamp(57px, 13vw, 76px); }
+  .contact-inner h1, .contact-inner h2 { font-size: clamp(57px, 13vw, 76px); }
   .contact-description { font-size: 13px; }
   .social-links { gap: 19px; margin-top: 35px; }
   .footer-inner { min-height: 80px; flex-wrap: wrap; gap: 7px 12px; padding-block: 15px; }

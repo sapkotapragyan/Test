@@ -20,11 +20,11 @@ The website provides visitors with an overview of who I am, what I create, and h
 
 ## ✨ Features
 
-- **Dashboard** – A welcoming homepage with an overview of the website.
-- **About Me** – Information about my background, interests, and journey.
-- **Projects** – A collection of my development projects and creative work.
-- **Photo Gallery** – A space to showcase memorable moments and photographs.
-- **Contact** – A dedicated section for communication and collaboration.
+- **Home** – A welcoming introduction and links to the rest of the portfolio.
+- **About Me** – Information about my background, interests, and skills.
+- **Selected Work** – Projects and web development experience.
+- **Journey** – Education and creative experiences.
+- **Contact** – Ways to connect and collaborate.
 - **Responsive Design** – Designed to provide a user-friendly browsing experience.
 
 ## 🛠️ Technologies Used
@@ -43,15 +43,15 @@ The website provides visitors with an overview of who I am, what I create, and h
 - **Bootstrap:** Responsive components and layout.
 - **GitHub Pages:** Website hosting and deployment.
 
-## 📂 Website Sections
+## 📂 Website Pages
 
-| Section   | Description                       |
-| --------- | --------------------------------- |
-| Dashboard | Main landing page                 |
-| About Me  | Personal introduction             |
-| Projects  | Development and creative projects |
-| Photos    | Personal photo gallery            |
-| Contact   | Contact and communication details |
+| Page | Description |
+| --- | --- |
+| `index.html` | Home and portfolio introduction |
+| `aboutme.html` | Personal introduction and areas of interest |
+| `project.html` | Selected project |
+| `journey.html` | Education and participation timeline |
+| `contact.html` | Contact details and social profiles |
 
 ## 🚀 Live Demo
 
