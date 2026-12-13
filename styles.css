@@ -159,6 +159,10 @@ button { font: inherit; }
 .contact-phone { display: inline-flex; align-items: center; gap: 12px; padding-bottom: 6px; border-bottom: 1px solid #9db29b; color: var(--text); font: 600 19px var(--font-display); letter-spacing: -.025em; }
 .contact-phone .phone-icon { width: 19px; height: 19px; flex: 0 0 auto; color: var(--accent); }
 .contact-phone > span:last-child { color: var(--accent); font-size: 15px; }
+.contact-email { display: inline-flex; align-items: center; gap: 12px; margin-top: 16px; color: var(--muted); font-size: 14px; transition: color .2s; }
+.contact-email:hover { color: var(--accent); }
+.contact-email .email-icon { width: 19px; height: 19px; flex: 0 0 auto; color: var(--accent); }
+.contact-email + .social-links { margin-top: 32px; }
 .social-links { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 47px; }
 .social-links a { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid #d5ddcf; border-radius: 50%; background: rgb(255 255 255 / 56%); color: var(--accent); transition: color .2s, background .2s, transform .2s; }
 .social-links a:hover { transform: translateY(-2px); background: var(--accent); color: #fff; }
