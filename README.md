@@ -20,11 +20,8 @@ The website provides visitors with an overview of who I am, what I create, and h
 
 ## ✨ Features
 
-- **Home** – A welcoming introduction and links to the rest of the portfolio.
-- **About Me** – Information about my background, interests, and skills.
-- **Selected Work** – Projects and web development experience.
-- **Journey** – Education and creative experiences.
-- **Contact** – Ways to connect and collaborate.
+- **Home** – A scrollable portfolio with About, Journey, Selected Work, and Contact sections.
+- **Contact page** – A separate page for contact details and social profiles.
 - **Responsive Design** – Designed to provide a user-friendly browsing experience.
 
 ## 🛠️ Technologies Used
@@ -47,11 +44,11 @@ The website provides visitors with an overview of who I am, what I create, and h
 
 | Page | Description |
 | --- | --- |
-| `index.html` | Home and portfolio introduction |
-| `aboutme.html` | Personal introduction and areas of interest |
-| `project.html` | Selected project |
-| `journey.html` | Education and participation timeline |
-| `contact.html` | Contact details and social profiles |
+| `index.html` | Scrollable home, About, Journey, Work, and Contact sections |
+| `aboutme.html` | Standalone personal introduction |
+| `journey.html` | Standalone education and participation timeline |
+| `project.html` | Standalone selected project |
+| `contact.html` | Separate contact page |
 
 ## 🚀 Live Demo
 
